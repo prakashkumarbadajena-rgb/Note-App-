@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Notes App</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container mx-auto p-5">
+
+    <!-- Header -->
+    <div class="text-center mb-10">
+      <h1 class="text-5xl font-bold text-white">
+        Notes App
+      </h1>
+
+      <p class="text-white/70 mt-3">
+        Fetch API CRUD Notes Application
+      </p>
+    </div>
+
+    <!-- Form -->
+    <div class="glass p-6 rounded-3xl mb-10">
+
+      <div class="grid md:grid-cols-3 gap-4">
+
+        <input
+          type="text"
+          id="title"
+          placeholder="Enter title"
+          class="input-style"
+        />
+
+        <input
+          type="text"
+          id="search"
+          placeholder="Search notes..."
+          class="input-style"
+        />
+
+        <button
+          onclick="addNote()"
+          class="add-btn"
+        >
+          Add Note
+        </button>
+
+      </div>
+
+      <textarea
+        id="content"
+        rows="4"
+        placeholder="Write note content..."
+        class="input-style w-full mt-4"
+      ></textarea>
+
+    </div>
+
+    <!-- Notes -->
+    <div
+      id="notesContainer"
+      class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"
+    ></div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
